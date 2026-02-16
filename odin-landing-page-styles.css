@@ -1,0 +1,8 @@
+.hero-section {
+  display: flex;
+}
+
+.hero-right-section {
+  width: 600px;
+  height: auto;
+}

@@ -1,8 +1,75 @@
-.hero-section {
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+.header-container,
+.header-links,
+.hero-container {
   display: flex;
 }
 
-.hero-right-section {
+.header-section,
+.hero-section {
+  background-color: darkviolet;
+}
+
+.container {
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.header-container,
+.hero-container {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-logo,
+.hero-main-text {
+  color: #F9FAF8;
+}
+
+.header-logo,
+.buy-now-button {
+  font-weight: 700;
+}
+
+.header-logo {
+  font-size: 20px;
+}
+
+.header-links,
+.hero-secondary-text {
+  font-size: 18px;
+  color: #E5E7EB;
+}
+
+.header-links {
+  gap: 20px;
+}
+
+.hero-left-section {
+  width: 550px;
+}
+
+.hero-main-text {
+  font-size: 48px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.buy-now-button {
+  background-color: orangered;
+  color: white;
+  padding: 7px 26px;
+  border-width: 0;
+  border-style: solid;
+  border-radius: 5px;
+}
+
+.hero-main-image {
   width: 600px;
   height: auto;
+  border-radius: 15px;
 }

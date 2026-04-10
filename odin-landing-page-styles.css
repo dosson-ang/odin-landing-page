@@ -4,7 +4,10 @@
 
 .header-container,
 .header-links,
-.hero-container {
+.hero-container,
+.categories-header-information-container,
+.gaming-peripheral-categories,
+.gaming-peripheral-category {
   display: flex;
 }
 
@@ -20,8 +23,15 @@
 }
 
 .header-container,
-.hero-container {
+.hero-container,
+.gaming-peripheral-categories {
   justify-content: space-between;
+}
+
+.header-container,
+.hero-container,
+.gaming-peripheral-categories,
+.gaming-peripheral-category {
   align-items: center;
 }
 
@@ -40,8 +50,13 @@
 }
 
 .header-links,
-.hero-secondary-text {
+.hero-secondary-text,
+.gaming-peripheral-description {
   font-size: 18px;
+}
+
+.header-links,
+.hero-secondary-text {
   color: #E5E7EB;
 }
 
@@ -53,9 +68,14 @@
   width: 550px;
 }
 
+.hero-main-text,
+.categories-header-information {
+  font-weight: 900;
+}
+
+
 .hero-main-text {
   font-size: 48px;
-  font-weight: 900;
   margin: 0;
 }
 
@@ -70,6 +90,36 @@
 
 .hero-main-image {
   width: 600px;
-  height: auto;
   border-radius: 15px;
+}
+
+.categories-header-information-container,
+.gaming-peripheral-category {
+  justify-content: center;
+}
+
+.categories-header-information {
+  font-size: 36px;
+  color: #1F2937;
+}
+
+.gaming-peripheral-category {
+  flex-direction: column;
+}
+
+.gaming-peripheral-image {
+  border-radius: 10px;
+}
+
+.controllers-category-image,
+.keyboards-category-image {
+  width: 300px;
+}
+
+.vr-headsets-category-image {
+  width: 350px;
+}
+
+.gaming-mouse-category-image {
+  width: 270px;
 }

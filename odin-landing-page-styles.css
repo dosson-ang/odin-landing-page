@@ -12,14 +12,15 @@
 }
 
 .header-section,
-.hero-section {
+.hero-section,
+.testimonial-section {
   background-color: darkviolet;
 }
 
 .container {
   max-width: 1450px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 20px 0;
 }
 
 .header-container,
@@ -36,7 +37,8 @@
 }
 
 .header-logo,
-.hero-main-text {
+.hero-main-text,
+.testimonial-text {
   color: #F9FAF8;
 }
 
@@ -56,7 +58,8 @@
 }
 
 .header-links,
-.hero-secondary-text {
+.hero-secondary-text,
+.testimonial-source {
   color: #E5E7EB;
 }
 
@@ -72,7 +75,6 @@
 .categories-header-information {
   font-weight: 900;
 }
-
 
 .hero-main-text {
   font-size: 48px;
@@ -101,6 +103,9 @@
 .categories-header-information,
 .testimonial-text {
   font-size: 36px;
+}
+
+.categories-header-information {
   color: #1F2937;
 }
 
@@ -127,4 +132,14 @@
 
 .testimonial-text {
   font-weight: 300;
+  font-style: italic;
+}
+
+.testimonial-source-container {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.testimonial-source {
+  font-size: 24px;
 }

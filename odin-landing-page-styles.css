@@ -98,7 +98,8 @@
   justify-content: center;
 }
 
-.categories-header-information {
+.categories-header-information,
+.testimonial-text {
   font-size: 36px;
   color: #1F2937;
 }
@@ -122,4 +123,8 @@
 
 .gaming-mouse-category-image {
   width: 270px;
+}
+
+.testimonial-text {
+  font-weight: 300;
 }

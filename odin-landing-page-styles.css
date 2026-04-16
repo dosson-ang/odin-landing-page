@@ -7,7 +7,9 @@
 .hero-container,
 .categories-header-information-container,
 .gaming-peripheral-categories,
-.gaming-peripheral-category {
+.gaming-peripheral-category,
+.call-to-action-container,
+.call-to-action-right-section {
   display: flex;
 }
 
@@ -38,7 +40,9 @@
 
 .header-logo,
 .hero-main-text,
-.testimonial-text {
+.buy-now-button,
+.testimonial-text,
+.call-to-action-main-text {
   color: #F9FAF8;
 }
 
@@ -47,19 +51,23 @@
   font-weight: 700;
 }
 
-.header-logo {
-  font-size: 20px;
+.header-logo,
+.testimonial-source,
+.call-to-action-main-text {
+  font-size: 24px;
 }
 
 .header-links,
 .hero-secondary-text,
-.gaming-peripheral-description {
+.gaming-peripheral-description,
+.call-to-action-secondary-text {
   font-size: 18px;
 }
 
 .header-links,
 .hero-secondary-text,
-.testimonial-source {
+.testimonial-source,
+.call-to-action-secondary-text {
   color: #E5E7EB;
 }
 
@@ -81,9 +89,9 @@
   margin: 0;
 }
 
-.buy-now-button {
+.buy-now-button,
+.call-to-action-container {
   background-color: orangered;
-  color: white;
   padding: 7px 26px;
   border-width: 0;
   border-style: solid;
@@ -95,8 +103,13 @@
   border-radius: 15px;
 }
 
+.categories-container {
+  padding: 60px 0;
+}
+
 .categories-header-information-container,
-.gaming-peripheral-category {
+.gaming-peripheral-category,
+.call-to-action-right-section {
   justify-content: center;
 }
 
@@ -109,7 +122,8 @@
   color: #1F2937;
 }
 
-.gaming-peripheral-category {
+.gaming-peripheral-category,
+.call-to-action-right-section {
   flex-direction: column;
 }
 
@@ -130,6 +144,10 @@
   width: 270px;
 }
 
+.testimonial-container {
+  padding: 68px 0;
+}
+
 .testimonial-text {
   font-weight: 300;
   font-style: italic;
@@ -140,6 +158,21 @@
   justify-content: flex-end;
 }
 
-.testimonial-source {
-  font-size: 24px;
+.call-to-action-section {
+  padding: 110px 0;
+}
+
+.call-to-action-container {
+  justify-content: space-evenly;
+  padding: 60px 0;
+}
+
+.call-to-action-main-text,
+.call-to-action-secondary-text {
+  margin: 0;
+}
+
+.second-button {
+  border-width: 2px;
+  border-color: white;
 }

@@ -1,1 +1,1 @@
-# odin-landing-page
+This is a landing page project from The Odin Project that helped me practice and apply the knowledge I've gained from TOP's lessons on how to use Flexbox to arrange and position the HTML elements of my webpages to make them look cleaner and help the people who would potentially visit the webpages I would eventually create, to navigate through them more easily. Aside from Flexbox, I've also used the HTML and CSS that I've learned from the previous lessons of TOP's Foundation Course.
